@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01_login",
+    "name": "Login Screen",
+    "route": "/login/",
+    "auth_required": false,
+    "context": "Unauthenticated user signing into Linkding.",
+    "url": "http://127.0.0.1:9090/login/",
+    "screenshot_path": "reports/llm_artifacts/01_login.png",
+    "html_path": "reports/llm_artifacts/01_login.html"
+  },
+  {
+    "id": "02_bookmarks_list",
+    "name": "Bookmarks Dashboard",
+    "route": "/bookmarks",
+    "auth_required": true,
+    "context": "Authenticated user browsing, searching, and managing saved bookmarks.",
+    "url": "http://127.0.0.1:9090/bookmarks",
+    "screenshot_path": "reports/llm_artifacts/02_bookmarks_list.png",
+    "html_path": "reports/llm_artifacts/02_bookmarks_list.html"
+  },
+  {
+    "id": "03_add_bookmark",
+    "name": "Add Bookmark Form",
+    "route": "/bookmarks/new",
+    "auth_required": true,
+    "context": "Authenticated user adding a new URL with title, description, tags, and flags.",
+    "url": "http://127.0.0.1:9090/bookmarks/new",
+    "screenshot_path": "reports/llm_artifacts/03_add_bookmark.png",
+    "html_path": "reports/llm_artifacts/03_add_bookmark.html"
+  },
+  {
+    "id": "04_settings_integrations",
+    "name": "Integrations & API Settings",
+    "route": "/settings/integrations",
+    "auth_required": true,
+    "context": "Authenticated user configuring REST API tokens, bookmarklets, and browser extensions.",
+    "url": "http://127.0.0.1:9090/settings/integrations",
+    "screenshot_path": "reports/llm_artifacts/04_settings_integrations.png",
+    "html_path": "reports/llm_artifacts/04_settings_integrations.html"
+  }
+]
